@@ -22,7 +22,7 @@
 }
 
 .logo{
-    background-image: url("amazon.png");
+    background-image: url("images/amazon.png");
     background-size:cover;
     height:50px;
     width:100%;
@@ -482,7 +482,7 @@ ul a {
 }
 
 .logo{
-    background-image: url("amazon.png");
+    background-image: url("images/amazon.png");
     background-size:cover;
     height:50px;
     width: 170px;
